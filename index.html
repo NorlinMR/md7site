@@ -1,33 +1,41 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
   <meta charset="UTF-8" />
-  <title>QR Generator Pro</title>
+  <title>QR Code Generator</title>
   <link rel="stylesheet" href="style.css" />
 </head>
+
 <body>
+  <div class="app">
+    <div class="container">
+      <h1>QR Code Generator</h1>
 
-<div class="container">
-  <h1>QR Generator Pro</h1>
+      <input id="qrText" type="text" placeholder="Enter text or URL" />
 
-  <input id="qrText" type="text" placeholder="Enter text or URL" />
+      <label>QR Color</label>
+      <input type="color" id="qrColor" value="#000000" />
 
-  <label>QR Color</label>
-  <input type="color" id="qrColor" value="#000000" />
+      <label>Center Logo (optional)</label>
+      <input type="file" id="logoInput" accept="image/*" />
 
-  <label>Center Logo (optional)</label>
-  <input type="file" id="logoInput" accept="image/*" />
+      <button id="generateBtn">Generate QR</button>
+      <button id="downloadBtn" disabled>Download QR</button>
 
-  <button id="generateBtn">Generate QR</button>
-  <button id="downloadBtn" disabled>Download QR</button>
+      <div id="qrResult"></div>
 
-  <div id="qrResult"></div>
+    </div>
+    <button id="clearHistoryBtn">Clear History</button>
+    <h3>History</h3>
+    <ul id="history"></ul>
+    <div class="footer">
+      <footer>by Norlin MD </footer>
+    </div>
+  </div>
 
-  <h3>History</h3>
-  <ul id="history"></ul>
-</div>
-
-<script src="https://cdn.jsdelivr.net/npm/qrcodejs/qrcode.min.js"></script>
-<script src="script.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/qrcodejs/qrcode.min.js"></script>
+  <script src="script.js"></script>
 </body>
+
 </html>
