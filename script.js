@@ -4,6 +4,7 @@ const qrBox = document.getElementById("qrResult");
 const qrColor = document.getElementById("qrColor");
 const logoInput = document.getElementById("logoInput");
 const historyList = document.getElementById("history");
+const clearHistoryBtn = document.getElementById("clearHistoryBtn");
 
 loadHistory();
 
@@ -16,8 +17,8 @@ btn.addEventListener("click", () => {
 
   new QRCode(qrBox, {
     text,
-    width: 200,
-    height: 200,
+    width: 300,
+    height: 300,
     colorDark: qrColor.value,
     colorLight: "#ffffff"
   });
@@ -68,3 +69,13 @@ function loadHistory() {
     historyList.appendChild(li);
   });
 }
+function clearHistory() {
+  localStorage.removeItem("qrHistory");
+  loadHistory();
+} 
+clearHistoryBtn.addEventListener("click", ()=> {
+  if (confirm("Are you sure you want to clear history?")) {
+    localStorage.removeItem("qrHistory");
+    loadHistory();
+  }
+});
