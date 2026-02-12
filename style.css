@@ -2,12 +2,20 @@ body {
   background: #0f0f0f;
   color: white;
   font-family: Arial, sans-serif;
-  display: flex;
+  display:inline-block;
   justify-content: center;
   align-items: center;
   height: 100vh;
 }
+.app {
+  display: flex;
+  flex-direction: column;
+  width: 100vw;
+  height: 100vh;
+  justify-content: center;
+  align-items: center;
 
+}
 .container {
   background: #1e1e1e;
   padding: 25px;
@@ -15,7 +23,15 @@ body {
   text-align: center;
   width: 300px;
 }
-
+.footer {
+  margin-top: 20px;
+  font-size: 12px;
+  color: #ffffff;
+  display:inline-block;
+  justify-content: center;
+  height: 20px;
+  width: 200px;
+}
 input {
   width: 100%;
   padding: 10px;
@@ -37,4 +53,54 @@ button {
 
 #qrResult {
   margin-top: 15px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
 }
+
+.history {
+  margin-top: 20px;
+  text-align: left;
+}
+.history h2 {
+  margin-bottom: 10px;
+}
+.history ul {
+  list-style: none;
+  padding: 0;
+}
+.history li {
+  background: #2e2e2e;
+  padding: 8px;
+  border-radius: 6px;
+  margin-bottom: 5px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.history li button {
+  background: #ff5555;
+  border: none;
+  border-radius: 6px;
+  color: white;
+  padding: 5px 10px;
+  cursor: pointer;
+}       
+.history li button:hover {
+  background: #ff0000;
+}       
+.history li:hover {
+  background: #3e3e3e;
+}     
+#clearHistoryBtn {
+  width: 150px;
+  background: #ff5555;
+  border: none;
+  border-radius: 6px;
+  color: white;
+  padding: 10px;
+  cursor: pointer;
+}
+#clearHistoryBtn:hover {
+  background: #ff0000;
+}     
